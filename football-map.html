@@ -45,4 +45,5 @@ svg.addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-drag.x
 function endDrag(){drag=null;svg.classList.remove("dragging");setTimeout(()=>suppressClick=false,0)}svg.addEventListener("pointerup",endDrag);svg.addEventListener("pointercancel",endDrag);svg.addEventListener("pointerleave",()=>{if(drag&&!suppressClick)endDrag()});
 svg.addEventListener("wheel",e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();zoom(e.deltaY>0?1.2:.84)}},{passive:false});
 const initial=new URLSearchParams(location.search).get("county");if(initial){const key=norm(initial).replace(/[^a-z0-9]/g,"");const c=counties.find(x=>norm(x.name).replace(/[^a-z0-9]/g,"")===key||norm(x.id).replace(/[^a-z0-9]/g,"")===key);selected=initial==="unknown"?"unknown":c?.id||"";county.value=selected;}setBox(base);render();
-</script></body></html>
+</script><script defer src="/assets/bouncing-ball.js"></script>
+</body></html>

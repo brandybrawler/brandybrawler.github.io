@@ -126,4 +126,5 @@ function move(n){if(active.length){index=(index+n+active.length)%active.length;r
 document.getElementById('screenshot-prev').addEventListener('click',()=>move(-1));document.getElementById('screenshot-next').addEventListener('click',()=>move(1));document.getElementById('screenshot-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('close',()=>{large.removeAttribute('src');if(opener)opener.focus();});dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}if(e.key==='ArrowRight'){e.preventDefault();move(1);}});large.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX;},{passive:true});large.addEventListener('touchend',e=>{if(startX!==null){const delta=e.changedTouches[0].clientX-startX;if(Math.abs(delta)>50)move(delta>0?-1:1);startX=null;}},{passive:true});refresh();
 })();
 </script>
+<script defer src="/assets/bouncing-ball.js"></script>
 </body></html>
