@@ -49,7 +49,18 @@
      "name": "Shaban Mwachokozi",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Embu",
+    "countySource": "https://www.kenyanews.go.ke/3k-fc-set-for-premier-league-challenge/",
+    "locationType": "Directory-listed county",
+    "ground": "Moi Stadium, Embu",
+    "groundSource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "history": "First club from Embu County to reach the Kenyan top flight, following promotion in 2026.",
+    "historySource": "https://www.kenyanews.go.ke/migori-youth-fc-crowned-fkf-nsl-champions-in-embu/",
+    "website": "https://3k-fc-official.vercel.app/"
+   },
+   "id": "1-3k"
   },
   {
    "tier": 1,
@@ -103,7 +114,22 @@
      "name": "Tyson Otieno",
      "source": "https://www.national-football-teams.com/app.php/club/4693/2026_1/Afc_Leopards_Nairobi.html"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Nyayo National Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums",
+    "founded": "1964",
+    "foundedSource": "https://afcleopards.co.ke/our-milestones/",
+    "history": "Established through the merger of Nairobi clubs under the name Abaluhya United FC.",
+    "historySource": "https://afcleopards.co.ke/our-milestones/",
+    "colours": "Blue and white (home kit)",
+    "coloursSource": "https://afcleopards.co.ke/shop/",
+    "website": "https://afcleopards.co.ke/"
+   },
+   "id": "1-afc-leopards"
   },
   {
    "tier": 1,
@@ -153,7 +179,15 @@
      "name": "Walter Wafula",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Bomet",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Bomet Green Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-aps-bomet"
   },
   {
    "tier": 1,
@@ -203,7 +237,15 @@
      "name": "Thomas Wainaina",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Mbaraki Sports Club",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-bandari"
   },
   {
    "tier": 1,
@@ -329,7 +371,22 @@
      "name": "Sylvester Owino",
      "source": "https://gornews.co.ke/gor-mahia-squad-season-2026-2027/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Nyayo National Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums",
+    "founded": "1968",
+    "history": "Won the African Cup Winners’ Cup in 1987.",
+    "historySource": "https://www.gormahia.com/honours/",
+    "foundedSource": "https://www.gormahia.com/gor-news/59-years-of-top-flight-football/",
+    "colours": "Green and white",
+    "coloursSource": "https://www.gormahia.com/gor-news/evolution-of-gor-mahia-jersey-since-1968/",
+    "website": "https://www.gormahia.com/"
+   },
+   "id": "1-gor-mahia"
   },
   {
    "tier": 1,
@@ -379,7 +436,15 @@
      "name": "Maurice Owino",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kakamega",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Bukhungu Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-kakamega-homeboyz"
   },
   {
    "tier": 1,
@@ -429,7 +494,15 @@
      "name": "Paul Kinyanjui",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "KCB Sports Club",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-kcb"
   },
   {
    "tier": 1,
@@ -479,7 +552,17 @@
      "name": "Victor Haki",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Police Sacco Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums",
+    "history": "Won their first league title in the 2024/25 season.",
+    "historySource": "https://footballkenya.org/sportpesa-league/history"
+   },
+   "id": "1-kenya-police"
   },
   {
    "tier": 1,
@@ -529,7 +612,15 @@
      "name": "Victor Ngume",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Narok",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Awendo Green Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-mara-sugar"
   },
   {
    "tier": 1,
@@ -579,7 +670,19 @@
      "name": "Wycliford Oduor",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Kasarani Annex",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums",
+    "founded": "1994",
+    "foundedSource": "https://www.rsssf.org/tablesk/kenyafound.html",
+    "history": "Won the 2008 Kenyan league championship.",
+    "historySource": "https://footballkenya.org/sportpesa-league/history"
+   },
+   "id": "1-mathare-united"
   },
   {
    "tier": 1,
@@ -709,7 +812,17 @@
      "name": "Yusuf Ochieng",
      "source": "https://migoriyouth.com/team"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Migori",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Awendo Green Stadium",
+    "groundSource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "history": "Won the 2025/26 National Super League title.",
+    "historySource": "https://www.kenyanews.go.ke/migori-youth-fc-crowned-fkf-nsl-champions-in-embu/"
+   },
+   "id": "1-migori-youth"
   },
   {
    "tier": 1,
@@ -787,7 +900,15 @@
      "name": "Waziri Junior",
      "source": "https://mombasaunited.com/squad"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Kwale Stadium, Ukunda",
+    "groundSource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122"
+   },
+   "id": "1-mombasa-united"
   },
   {
    "tier": 1,
@@ -837,7 +958,15 @@
      "name": "Steven Kimari",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Murang'a",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Murang'a Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-muranga-seal"
   },
   {
    "tier": 1,
@@ -887,7 +1016,15 @@
      "name": "Muhammad Shaban Jagason",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Camp Toyoyo",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-nairobi-united"
   },
   {
    "tier": 1,
@@ -937,7 +1074,15 @@
      "name": "Teddy Dok",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Camp Toyoyo",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-posta-rangers"
   },
   {
    "tier": 1,
@@ -987,7 +1132,15 @@
      "name": "Pavelh Ndzila",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kisii",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Gusii Stadium",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-shabana"
   },
   {
    "tier": 1,
@@ -1037,7 +1190,22 @@
      "name": "Victor Mbaoma",
      "source": "https://tuskerfc.com/tusker-fc-sign-nigerian-striker-mbaoma-from-remo-stars/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Ruaraka Sports Club",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums",
+    "founded": "1937",
+    "foundedSource": "https://www.rsssf.org/tablesk/kenyafound.html",
+    "history": "Originally known as Kenya Breweries FC.",
+    "historySource": "https://www.rsssf.org/tablesk/kenyafound.html",
+    "colours": "Yellow, black and white (club merchandise)",
+    "coloursSource": "https://tuskerfc.com/do-you-want-a-tusker-fc-jersey/",
+    "website": "https://tuskerfc.com/"
+   },
+   "id": "1-tusker"
   },
   {
    "tier": 1,
@@ -1087,7 +1255,15 @@
      "name": "Teddy Osok",
      "source": "https://kenyafrontline.com/sportpesa-premier-league-transfer-centre-complete-list-of-every-2026-27-pre-season-deal/"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://kenyafootballdata.com/tournament_teams.php?t=uftn0122",
+    "locationType": "Directory-listed county",
+    "ground": "Ulinzi Sports Complex",
+    "groundSource": "https://footballkenya.org/sportpesa-league/stadiums"
+   },
+   "id": "1-ulinzi-stars"
   },
   {
    "tier": 2,
@@ -1096,7 +1272,13 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)"
+   },
+   "id": "2-bb-fc"
   },
   {
    "tier": 2,
@@ -1105,7 +1287,12 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "ground": "Stima Club",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-equity-bank"
   },
   {
    "tier": 2,
@@ -1114,7 +1301,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kirinyaga",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Wanguru Stadium, Mwea",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-fortune-sacco"
   },
   {
    "tier": 2,
@@ -1123,7 +1318,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kisii",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Tendere Ground",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-gucha-stars"
   },
   {
    "tier": 2,
@@ -1132,7 +1335,12 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "ground": "Mukerenju",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-kabati-youth"
   },
   {
    "tier": 2,
@@ -1141,7 +1349,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Police Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-kariobangi-sharks"
   },
   {
    "tier": 2,
@@ -1150,7 +1366,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Vapor Grounds, Kawangware",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-kibera-black-stars"
   },
   {
    "tier": 2,
@@ -1159,7 +1383,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Kibera",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-kibera-soccer-fc"
   },
   {
    "tier": 2,
@@ -1168,7 +1400,13 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Trans Nzoia",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)"
+   },
+   "id": "2-kiminini-combined-fc"
   },
   {
    "tier": 2,
@@ -1177,7 +1415,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kisumu",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Moi Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-kisumu-allstars"
   },
   {
    "tier": 2,
@@ -1186,7 +1432,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Vihiga",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Mumboha Grounds",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-luanda-villa"
   },
   {
    "tier": 2,
@@ -1195,7 +1449,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nandi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Kipchoge Stadium, Kapsabet",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-mfalme-fc"
   },
   {
    "tier": 2,
@@ -1204,7 +1466,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Homa Bay",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Raila Odinga Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-mofa"
   },
   {
    "tier": 2,
@@ -1213,7 +1483,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Police Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-nairobi-city-stars"
   },
   {
    "tier": 2,
@@ -1222,7 +1500,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Ruaraka Grounds",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-naivas"
   },
   {
    "tier": 2,
@@ -1231,7 +1517,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Bungoma",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Sudi Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-nzoia-sugar"
   },
   {
    "tier": 2,
@@ -1365,7 +1659,15 @@
      "name": "Victor NDAJI CHIGOZIE",
      "source": "https://www.kenyafootballdata.com/team_players.php?t=uftm00040"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Machakos",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Kenyatta Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-sofapaka"
   },
   {
    "tier": 2,
@@ -1374,7 +1676,12 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "ground": "Kipchoge Keini Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-soy-united"
   },
   {
    "tier": 2,
@@ -1383,7 +1690,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Dandora Stadium",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-spitfire-fc"
   },
   {
    "tier": 2,
@@ -1392,7 +1707,15 @@
    "zone": "",
    "source": "https://footballkenya.org/national-super-league/table",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200",
+    "locationType": "Reported ground area (not verified club headquarters)",
+    "ground": "Ruaraka Grounds",
+    "groundSource": "https://www.fkfleagues.co.ke/fixtures/nsl2627/200"
+   },
+   "id": "2-talanta"
   },
   {
    "tier": 3,
@@ -1406,7 +1729,15 @@
      "name": "Wycliffe ONYANGO",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kisumu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Nyamache Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-amani-youth-fc"
   },
   {
    "tier": 3,
@@ -1420,7 +1751,15 @@
      "name": "Evans Senior MALIACH MAKARI",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kakamega",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Lions Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-aps-seals-fc"
   },
   {
    "tier": 3,
@@ -1450,7 +1789,15 @@
      "name": "Shaban MWACHOKOZI",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Mbaraki Sports Club",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-bandari-youth-fc"
   },
   {
    "tier": 3,
@@ -1472,7 +1819,15 @@
      "name": "Steven OUMA",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Uasin Gishu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Bondeni Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-bondeni-fc"
   },
   {
    "tier": 3,
@@ -1518,7 +1873,15 @@
      "name": "Mohamed OMAR",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kwale",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Nyumbasita Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-bumbani-stars"
   },
   {
    "tier": 3,
@@ -1616,7 +1979,15 @@
      "name": "Wycliffe WANYONYI",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Bungoma",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Bungoma High School",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-bungoma-superstars"
   },
   {
    "tier": 3,
@@ -1642,7 +2013,15 @@
      "name": "Yustus Odwori",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Githunguri Ranch Primary School Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-butterfly-fc"
   },
   {
    "tier": 3,
@@ -1680,7 +2059,15 @@
      "name": "Silas ONINGO WAFULA",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Bungoma",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Ilala Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-compel-fc"
   },
   {
    "tier": 3,
@@ -1714,7 +2101,15 @@
      "name": "Sammy RIZIKI",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Serani Sports Club",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-congo-boyz"
   },
   {
    "tier": 3,
@@ -1723,7 +2118,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Delmonte Ndula Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-delmonte-fc"
   },
   {
    "tier": 3,
@@ -1781,7 +2184,15 @@
      "name": "Sammy VISENDI",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kwale",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kombani Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-denmak-fc-maganyakulo"
   },
   {
    "tier": 3,
@@ -1815,7 +2226,15 @@
      "name": "Paul NJUGUNA NGUGI",
      "source": "https://www.kenyafootballdata.com/tournament_players.php?t=uftn0171"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kitui",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Mpaka Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-fc-dynamo"
   },
   {
    "tier": 3,
@@ -1824,7 +2243,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Uasin Gishu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Eldoret Show Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-gfe-105-fc"
   },
   {
    "tier": 3,
@@ -1833,7 +2260,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Githunguri Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-githungri-seniors-fc"
   },
   {
    "tier": 3,
@@ -1842,7 +2277,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Murang'a",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Gituru Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-gituru-fc"
   },
   {
    "tier": 3,
@@ -1851,7 +2294,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Uasin Gishu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Huruma Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-great-rift-fc"
   },
   {
    "tier": 3,
@@ -1860,7 +2311,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "PSTC, Ruiru",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-green-berets"
   },
   {
    "tier": 3,
@@ -1869,7 +2328,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kisii",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Gusii Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-gucha-youth-fc"
   },
   {
    "tier": 3,
@@ -1878,7 +2345,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Turkana",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Nakamekwi Primary",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-hillside-fc"
   },
   {
    "tier": 3,
@@ -1887,7 +2362,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Embu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Ishiara Moyo Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-ishiara-fc"
   },
   {
    "tier": 3,
@@ -1896,7 +2379,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kahawa Barracks",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kahawa-united"
   },
   {
    "tier": 3,
@@ -1905,7 +2396,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Impala Sports Club",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kangemi-allstars"
   },
   {
    "tier": 3,
@@ -1914,7 +2413,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Red Carpet, Mlolongo",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kapa-fc"
   },
   {
    "tier": 3,
@@ -1923,7 +2430,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kariobangi North Primary Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kariobangi-legends-youth"
   },
   {
    "tier": 3,
@@ -1932,7 +2447,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kericho",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kericho Green Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kericho-rovers-fc"
   },
   {
    "tier": 3,
@@ -1941,7 +2464,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Gems Cambridge",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kibra-united"
   },
   {
    "tier": 3,
@@ -1950,7 +2481,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kericho",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kipchimchim Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-kipchimchim-group-fc"
   },
   {
    "tier": 3,
@@ -1959,7 +2498,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kericho",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "DMI Science School Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-lions-fc"
   },
   {
    "tier": 3,
@@ -1968,7 +2515,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kinunga Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-marafiki-fc"
   },
   {
    "tier": 3,
@@ -1977,7 +2532,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Machakos",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kenyatta Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-mcf-fc"
   },
   {
    "tier": 3,
@@ -1986,7 +2549,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kakamega",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "MMUST Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-mmust-sc"
   },
   {
    "tier": 3,
@@ -1995,7 +2566,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Serani Sports Club",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-mombasa-stars"
   },
   {
    "tier": 3,
@@ -2004,7 +2583,12 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "ground": "Muhoroni Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-muhoroni-youth"
   },
   {
    "tier": 3,
@@ -2013,7 +2597,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Taita Taveta",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Dawson Mwanyumba Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-mwatate-united"
   },
   {
    "tier": 3,
@@ -2022,7 +2614,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nakuru",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Nakuru Show Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-nakuru-bucks-fc"
   },
   {
    "tier": 3,
@@ -2031,7 +2631,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kajiado",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Namanga Town Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-namanga-river-fc"
   },
   {
    "tier": 3,
@@ -2040,7 +2648,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Turkana",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Lodwar Mixed Primary",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-napetet-titans-fc"
   },
   {
    "tier": 3,
@@ -2049,7 +2665,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Busia",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Amongura Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-obucuun-border-fc"
   },
   {
    "tier": 3,
@@ -2058,7 +2682,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Estadio de Kiganjo",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-police-youth"
   },
   {
    "tier": 3,
@@ -2067,7 +2699,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Uasin Gishu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Bishop Delaney Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-psalms-105-fc"
   },
   {
    "tier": 3,
@@ -2076,7 +2716,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Uasin Gishu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Potters House Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-reale-hospital-fc"
   },
   {
    "tier": 3,
@@ -2085,7 +2733,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kiriti Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-royal-fresh"
   },
   {
    "tier": 3,
@@ -2094,7 +2750,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Ruiru Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-ruiru-hotstars"
   },
   {
    "tier": 3,
@@ -2103,7 +2767,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nakuru",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "RVNP Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-rvnp-fc"
   },
   {
    "tier": 3,
@@ -2112,7 +2784,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "NYS Ground B",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-sailors-fc"
   },
   {
    "tier": 3,
@@ -2121,7 +2801,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kakamega",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Samitsi Boys School",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-samitsi-fc"
   },
   {
    "tier": 3,
@@ -2130,7 +2818,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Tana River",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Santiago Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-sango-sportiff"
   },
   {
    "tier": 3,
@@ -2139,7 +2835,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kakamega",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Siga Polytechnic Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-sigalagala-polytechnic-fc"
   },
   {
    "tier": 3,
@@ -2148,7 +2852,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Mombasa",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Changamwe Estate Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-simba-apparel"
   },
   {
    "tier": 3,
@@ -2157,7 +2869,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nakuru",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Afraha Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-st-josephs-youth"
   },
   {
    "tier": 3,
@@ -2166,7 +2886,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Strathmore University Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-strathmore-university"
   },
   {
    "tier": 3,
@@ -2175,7 +2903,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Migori",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Suna West Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-suna-west-fc"
   },
   {
    "tier": 3,
@@ -2184,7 +2920,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kisumu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kibos Prison Grounds",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-tbm-health-fc"
   },
   {
    "tier": 3,
@@ -2193,7 +2937,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Taita Taveta",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Alexander Sports Complex",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-teita-estate"
   },
   {
    "tier": 3,
@@ -2202,7 +2954,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Trans Nzoia",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Ndura Sports Complex",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-trans-nzoia-all-stars"
   },
   {
    "tier": 3,
@@ -2211,7 +2971,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nakuru",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "81 Tank Battalion, Lanet",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-vickers-fc"
   },
   {
    "tier": 3,
@@ -2220,7 +2988,12 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "ground": "Kidundu Stadium, Mbale",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-vihiga-united"
   },
   {
    "tier": 3,
@@ -2229,7 +3002,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Bungoma",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Ilala Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-webuye-sportiff-fc"
   },
   {
    "tier": 3,
@@ -2238,7 +3019,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Zetech University Ground",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-zetech-titans-fc"
   },
   {
    "tier": 3,
@@ -2247,7 +3036,15 @@
    "zone": "A-D: verify by group fixture source",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kericho",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171",
+    "locationType": "Directory-listed county",
+    "ground": "Kericho Green Stadium",
+    "groundSource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0171"
+   },
+   "id": "3-zoo-kericho-fc"
   },
   {
    "tier": 4,
@@ -2256,7 +3053,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Laikipia",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-4-kings-fc"
   },
   {
    "tier": 4,
@@ -2265,7 +3068,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-a-1000-sportiff-fc"
   },
   {
    "tier": 4,
@@ -2274,7 +3083,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-ack-cathedral-fc"
   },
   {
    "tier": 4,
@@ -2296,7 +3111,13 @@
      "name": "Jamal OBEID",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-afc-leopards-youth"
   },
   {
    "tier": 4,
@@ -2305,7 +3126,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Murang'a",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-amica-sacco-fc"
   },
   {
    "tier": 4,
@@ -2314,7 +3141,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-asec-huruma-fc"
   },
   {
    "tier": 4,
@@ -2323,7 +3156,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyandarua",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-aspire-nyahururu"
   },
   {
    "tier": 4,
@@ -2332,7 +3171,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-big-hawks-fc"
   },
   {
    "tier": 4,
@@ -2341,7 +3186,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-bomas-of-kenya-fc"
   },
   {
    "tier": 4,
@@ -2350,7 +3201,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-borehole-masters-fc"
   },
   {
    "tier": 4,
@@ -2359,7 +3216,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-burn-fc"
   },
   {
    "tier": 4,
@@ -2368,7 +3231,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-chui-rapids-fc"
   },
   {
    "tier": 4,
@@ -2377,7 +3246,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Murang'a",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-daddys-choice-fc"
   },
   {
    "tier": 4,
@@ -2386,7 +3261,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-delmonte-gatuanyaga"
   },
   {
    "tier": 4,
@@ -2395,7 +3276,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-desert-scorpion-fc"
   },
   {
    "tier": 4,
@@ -2413,7 +3300,13 @@
      "name": "Roy ONYANGO",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-dessert-scorpions"
   },
   {
    "tier": 4,
@@ -2422,7 +3315,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-embakasi-all-stars"
   },
   {
    "tier": 4,
@@ -2431,7 +3330,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-enkasiti-fc"
   },
   {
    "tier": 4,
@@ -2449,7 +3354,13 @@
      "name": "Samuel Kigo",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-fc-creative-hands"
   },
   {
    "tier": 4,
@@ -2458,7 +3369,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-g-olympics-fc"
   },
   {
    "tier": 4,
@@ -2467,7 +3384,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-gikambura-youth-fc"
   },
   {
    "tier": 4,
@@ -2476,7 +3399,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-githiga-olympic-rangers-fc"
   },
   {
    "tier": 4,
@@ -2590,7 +3519,13 @@
      "name": "Yorum ETYANG",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-githungri-seniors-fc"
   },
   {
    "tier": 4,
@@ -2599,7 +3534,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-gitunduti-fc"
   },
   {
    "tier": 4,
@@ -2608,7 +3549,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-glorions-fc"
   },
   {
    "tier": 4,
@@ -2617,7 +3564,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-golden-stars-academy"
   },
   {
    "tier": 4,
@@ -2723,7 +3676,8 @@
      "name": "Wycliffe NYAGAGWA AMINGA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-green-berets"
   },
   {
    "tier": 4,
@@ -2732,7 +3686,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-jericho-all-stars"
   },
   {
    "tier": 4,
@@ -2741,7 +3696,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-juja-sporting-fc"
   },
   {
    "tier": 4,
@@ -2767,7 +3723,8 @@
      "name": "Kivuvo",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-jumbo-t-fc"
   },
   {
    "tier": 4,
@@ -2776,7 +3733,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kagio-united"
   },
   {
    "tier": 4,
@@ -2878,7 +3836,8 @@
      "name": "Victor ASHINGA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-kahawa-pride-fc"
   },
   {
    "tier": 4,
@@ -2960,7 +3919,8 @@
      "name": "Wilfred Njoroge",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-kahawa-united"
   },
   {
    "tier": 4,
@@ -2974,7 +3934,8 @@
      "name": "Charles MUNALA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-kayole-young-stars"
   },
   {
    "tier": 4,
@@ -2983,7 +3944,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kenchic-fc"
   },
   {
    "tier": 4,
@@ -2992,7 +3954,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kenol-talent-youth-fc"
   },
   {
    "tier": 4,
@@ -3001,7 +3964,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kenyatta-hosipital-fc"
   },
   {
    "tier": 4,
@@ -3010,7 +3974,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kerugoya-spotiff-fc"
   },
   {
    "tier": 4,
@@ -3019,7 +3984,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kiambu-all-stars"
   },
   {
    "tier": 4,
@@ -3028,7 +3994,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-kiandu-blazers-fc"
   },
   {
    "tier": 4,
@@ -3037,7 +4004,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-kibagare-slums-fc"
   },
   {
    "tier": 4,
@@ -3046,7 +4019,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-kinsan-fc"
   },
   {
    "tier": 4,
@@ -3055,7 +4034,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Murang'a",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-kiranga-united-fc"
   },
   {
    "tier": 4,
@@ -3137,7 +4122,13 @@
      "name": "Vincent",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kirinyaga",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-kirinyaga-stars"
   },
   {
    "tier": 4,
@@ -3159,7 +4150,13 @@
      "name": "Nambuku NAMBOBOTO",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-ksg-ogopa"
   },
   {
    "tier": 4,
@@ -3177,7 +4174,13 @@
      "name": "Richard OMONDI",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-leads-united"
   },
   {
    "tier": 4,
@@ -3195,7 +4198,13 @@
      "name": "Elly MESSI",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-ligi-ndogo"
   },
   {
    "tier": 4,
@@ -3204,7 +4213,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kirinyaga",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-limbua-fc"
   },
   {
    "tier": 4,
@@ -3213,7 +4228,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-limuru-olympics"
   },
   {
    "tier": 4,
@@ -3222,7 +4243,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-lower-theta-community-fc"
   },
   {
    "tier": 4,
@@ -3231,7 +4258,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-lucky-stars-fc"
   },
   {
    "tier": 4,
@@ -3240,7 +4273,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-macmillan-fc"
   },
   {
    "tier": 4,
@@ -3249,7 +4288,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-mangu-fc"
   },
   {
    "tier": 4,
@@ -3263,7 +4308,13 @@
      "name": "Mark MWANIKI",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-mwihoko-sportive-fc"
   },
   {
    "tier": 4,
@@ -3272,7 +4323,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-mwiki-united"
   },
   {
    "tier": 4,
@@ -3281,7 +4338,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-nairobi-prison"
   },
   {
    "tier": 4,
@@ -3290,7 +4353,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Laikipia",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-nanyuki-youth-fc"
   },
   {
    "tier": 4,
@@ -3299,7 +4368,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-narumoru-youth-fc"
   },
   {
    "tier": 4,
@@ -3313,7 +4388,13 @@
      "name": "Samuel AMBALE KUSINDI",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-nashville-kenya"
   },
   {
    "tier": 4,
@@ -3327,7 +4408,13 @@
      "name": "Alex WARAI",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-new-mathare"
   },
   {
    "tier": 4,
@@ -3336,7 +4423,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-nguvu-homeboyz-fc"
   },
   {
    "tier": 4,
@@ -3345,7 +4438,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-nyeri-all-stars-fc"
   },
   {
    "tier": 4,
@@ -3354,7 +4453,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Laikipia",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-ol-pajeta-fc"
   },
   {
    "tier": 4,
@@ -3363,7 +4468,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nyeri",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-othaya-green-santos"
   },
   {
    "tier": 4,
@@ -3372,7 +4483,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Nairobi",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-panthers-fc"
   },
   {
    "tier": 4,
@@ -3381,7 +4498,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Meru",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-rockstars-fc"
   },
   {
    "tier": 4,
@@ -3390,7 +4513,13 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
+    "locationType": "Directory-listed county"
+   },
+   "id": "4-ruiru-flames-fc"
   },
   {
    "tier": 4,
@@ -3399,7 +4528,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-rware-city-fc"
   },
   {
    "tier": 4,
@@ -3413,7 +4543,8 @@
      "name": "Kelvin MACHIO",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-rware-united"
   },
   {
    "tier": 4,
@@ -3431,7 +4562,8 @@
      "name": "Phoenix MBOYA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-segera-fc"
   },
   {
    "tier": 4,
@@ -3440,7 +4572,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-shofco-mathare"
   },
   {
    "tier": 4,
@@ -3449,7 +4582,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-sipili-all-stars"
   },
   {
    "tier": 4,
@@ -3458,7 +4592,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-super-foam-fc"
   },
   {
    "tier": 4,
@@ -3472,7 +4607,8 @@
      "name": "Samuel GUTO MOGAKA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-super-roots-kiamumbi-fc"
   },
   {
    "tier": 4,
@@ -3486,7 +4622,8 @@
      "name": "Dennis MUKOYE",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-terror-squad"
   },
   {
    "tier": 4,
@@ -3504,7 +4641,8 @@
      "name": "Teddy BOYONGO",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-thika-cloth-mills-fc"
   },
   {
    "tier": 4,
@@ -3518,7 +4656,8 @@
      "name": "Stanley LUGALIA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-thika-homeboyz-utd"
   },
   {
    "tier": 4,
@@ -3527,7 +4666,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-thika-kings"
   },
   {
    "tier": 4,
@@ -3536,7 +4676,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-thindigua-n10-fc"
   },
   {
    "tier": 4,
@@ -3550,7 +4691,8 @@
      "name": "Iddy OTIENO ABICH",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-thunder-birds"
   },
   {
    "tier": 4,
@@ -3559,7 +4701,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-tropical-heat-fc"
   },
   {
    "tier": 4,
@@ -3568,7 +4711,8 @@
    "zone": "Eastern: subzones not resolved",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-tuk-hammers-fc"
   },
   {
    "tier": 4,
@@ -3582,7 +4726,8 @@
      "name": "Harun NJUGUNA KARNI HABA",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-tumutumu-fc"
   },
   {
    "tier": 4,
@@ -3596,7 +4741,8 @@
      "name": "Donwill Madolio",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-union-f-c"
   },
   {
    "tier": 4,
@@ -3605,7 +4751,8 @@
    "zone": "",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-unity-homes-fc"
   },
   {
    "tier": 4,
@@ -3614,7 +4761,8 @@
    "zone": "",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-utawala-youth-fc"
   },
   {
    "tier": 4,
@@ -3623,7 +4771,8 @@
    "zone": "",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-victors-faith"
   },
   {
    "tier": 4,
@@ -3693,7 +4842,8 @@
      "name": "Patrick Otieno",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-walalah-fc"
   },
   {
    "tier": 4,
@@ -3707,7 +4857,8 @@
      "name": "Johnstone KAGO NJOREGE",
      "source": "https://kenyafootballdata.com/tournament_players.php?t=uftn0170"
     }
-   ]
+   ],
+   "id": "4-water-works"
   },
   {
    "tier": 4,
@@ -3716,7 +4867,8 @@
    "zone": "",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-watuka-lilac-fc"
   },
   {
    "tier": 4,
@@ -3725,7 +4877,8 @@
    "zone": "",
    "source": "https://www.kenyafootballdata.com/tournament_teams.php?t=uftn0170",
    "status": "Competition list, updated 3 November 2026",
-   "players": []
+   "players": [],
+   "id": "4-waves-fc"
   },
   {
    "tier": 5,
@@ -3734,7 +4887,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-all-blacks-fc"
   },
   {
    "tier": 5,
@@ -3743,7 +4897,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-baltimore-soccer-academy"
   },
   {
    "tier": 5,
@@ -3752,7 +4907,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-boca-juniors-football-academy"
   },
   {
    "tier": 5,
@@ -3761,7 +4917,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-classic-fc"
   },
   {
    "tier": 5,
@@ -3770,7 +4927,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-diguna-fc"
   },
   {
    "tier": 5,
@@ -3779,7 +4937,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-fc-interdjinamory"
   },
   {
    "tier": 5,
@@ -3788,7 +4947,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-generation-sharp-foot"
   },
   {
    "tier": 5,
@@ -3797,7 +4957,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-karen-hospital-fc"
   },
   {
    "tier": 5,
@@ -3806,7 +4967,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-karura-greens-fc"
   },
   {
    "tier": 5,
@@ -3815,7 +4977,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-kings-football-academy"
   },
   {
    "tier": 5,
@@ -3824,7 +4987,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-kisa-all-stars"
   },
   {
    "tier": 5,
@@ -3833,7 +4997,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-kiserian-wenyeji-fc"
   },
   {
    "tier": 5,
@@ -3842,7 +5007,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-kuwinda-united"
   },
   {
    "tier": 5,
@@ -3851,7 +5017,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-kysa-cuk"
   },
   {
    "tier": 5,
@@ -3860,7 +5027,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-laiser-hill-scorpions"
   },
   {
    "tier": 5,
@@ -3869,7 +5037,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-ligi-ndogo-sports-club"
   },
   {
    "tier": 5,
@@ -3878,7 +5047,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-lions-fc-international"
   },
   {
    "tier": 5,
@@ -3887,7 +5057,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-makarios-iii-fc"
   },
   {
    "tier": 5,
@@ -3896,7 +5067,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-mathare-allstars-fc"
   },
   {
    "tier": 5,
@@ -3905,7 +5077,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-momentum-fc"
   },
   {
    "tier": 5,
@@ -3914,7 +5087,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-mseto-fc"
   },
   {
    "tier": 5,
@@ -3923,7 +5097,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-nairobi-prisons-fc"
   },
   {
    "tier": 5,
@@ -3932,7 +5107,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-nairobi-united-youth-fc"
   },
   {
    "tier": 5,
@@ -3941,7 +5117,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-nys-huduma"
   },
   {
    "tier": 5,
@@ -3950,7 +5127,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-nysa"
   },
   {
    "tier": 5,
@@ -3959,7 +5137,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-optiven-fc"
   },
   {
    "tier": 5,
@@ -3968,7 +5147,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-re-union-fc"
   },
   {
    "tier": 5,
@@ -3977,7 +5157,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-red-carpet-fc"
   },
   {
    "tier": 5,
@@ -3986,7 +5167,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-rongai-sports-fc"
   },
   {
    "tier": 5,
@@ -3995,7 +5177,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-royal-soccer-academy"
   },
   {
    "tier": 5,
@@ -4004,7 +5187,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-ruthimitu-fc"
   },
   {
    "tier": 5,
@@ -4013,7 +5197,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-santos-soka-academy"
   },
   {
    "tier": 5,
@@ -4022,7 +5207,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-sita-mbili-fc"
   },
   {
    "tier": 5,
@@ -4031,7 +5217,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-south-b-wazito"
   },
   {
    "tier": 5,
@@ -4040,7 +5227,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-sparks-fc"
   },
   {
    "tier": 5,
@@ -4049,7 +5237,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-state-city-academy"
   },
   {
    "tier": 5,
@@ -4058,7 +5247,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-steplink-fa"
   },
   {
    "tier": 5,
@@ -4067,7 +5257,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-tuk-hammers"
   },
   {
    "tier": 5,
@@ -4076,7 +5267,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-usacli"
   },
   {
    "tier": 5,
@@ -4085,7 +5277,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/regional-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "5-young-shine-fc"
   },
   {
    "tier": 6,
@@ -4094,7 +5287,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-achievers-men-fc"
   },
   {
    "tier": 6,
@@ -4103,7 +5297,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ajax-youth-fc"
   },
   {
    "tier": 6,
@@ -4112,7 +5307,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-amazon-tigers"
   },
   {
    "tier": 6,
@@ -4121,7 +5317,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ayala-athletic"
   },
   {
    "tier": 6,
@@ -4130,7 +5327,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-blue-bombers-sa"
   },
   {
    "tier": 6,
@@ -4139,7 +5337,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-boom-fc"
   },
   {
    "tier": 6,
@@ -4148,7 +5347,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-bul-youngstars-football-club"
   },
   {
    "tier": 6,
@@ -4157,7 +5357,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-bul-youngstars-youth"
   },
   {
    "tier": 6,
@@ -4166,7 +5367,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-cf-vilanova"
   },
   {
    "tier": 6,
@@ -4175,7 +5377,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-cheza-sports"
   },
   {
    "tier": 6,
@@ -4184,7 +5387,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ckl-africa"
   },
   {
    "tier": 6,
@@ -4193,7 +5397,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-cledun-fc"
   },
   {
    "tier": 6,
@@ -4202,7 +5407,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-cogni-skills-academy"
   },
   {
    "tier": 6,
@@ -4211,7 +5417,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-dagoretti-green-santos"
   },
   {
    "tier": 6,
@@ -4220,7 +5427,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-dagoretti-youth"
   },
   {
    "tier": 6,
@@ -4229,7 +5437,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-desai-fc"
   },
   {
    "tier": 6,
@@ -4238,7 +5447,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ditchez-ballers-football-club"
   },
   {
    "tier": 6,
@@ -4247,7 +5457,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-fc-premier"
   },
   {
    "tier": 6,
@@ -4256,7 +5467,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-fc-taawun"
   },
   {
    "tier": 6,
@@ -4265,7 +5477,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-fc-talents"
   },
   {
    "tier": 6,
@@ -4274,7 +5487,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-g-stars-fc"
   },
   {
    "tier": 6,
@@ -4283,7 +5497,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-gachie-soccer-fc"
   },
   {
    "tier": 6,
@@ -4292,7 +5507,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-garden-ego"
   },
   {
    "tier": 6,
@@ -4301,7 +5517,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-garden-sportiff"
   },
   {
    "tier": 6,
@@ -4310,7 +5527,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-gichungo-united"
   },
   {
    "tier": 6,
@@ -4319,7 +5537,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-gil-boys-fc"
   },
   {
    "tier": 6,
@@ -4328,7 +5547,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-gm-lifestyle"
   },
   {
    "tier": 6,
@@ -4337,7 +5557,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-green-kenya-academy"
   },
   {
    "tier": 6,
@@ -4346,7 +5567,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-gyff-fc"
   },
   {
    "tier": 6,
@@ -4355,7 +5577,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-highway-secondary"
   },
   {
    "tier": 6,
@@ -4364,7 +5587,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-huruma-sports-club"
   },
   {
    "tier": 6,
@@ -4373,7 +5597,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-icck-eagles"
   },
   {
    "tier": 6,
@@ -4382,7 +5607,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-icons-fc"
   },
   {
    "tier": 6,
@@ -4391,7 +5617,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-impala-fc"
   },
   {
    "tier": 6,
@@ -4400,7 +5627,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kagira-united"
   },
   {
    "tier": 6,
@@ -4409,7 +5637,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kangemi-atletico"
   },
   {
    "tier": 6,
@@ -4418,7 +5647,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-karura-allstars-fc"
   },
   {
    "tier": 6,
@@ -4427,7 +5657,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kawangware-academy"
   },
   {
    "tier": 6,
@@ -4436,7 +5667,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kenya-forest-services-fc"
   },
   {
    "tier": 6,
@@ -4445,7 +5677,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kenya-science"
   },
   {
    "tier": 6,
@@ -4454,7 +5687,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kesa"
   },
   {
    "tier": 6,
@@ -4463,7 +5697,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kibagare-slums-youth"
   },
   {
    "tier": 6,
@@ -4472,7 +5707,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kibagare-sportiff"
   },
   {
    "tier": 6,
@@ -4481,7 +5717,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kibera-azzuris"
   },
   {
    "tier": 6,
@@ -4490,7 +5727,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kibra-angels"
   },
   {
    "tier": 6,
@@ -4499,7 +5737,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kitchen-college"
   },
   {
    "tier": 6,
@@ -4508,7 +5747,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kuwinda-one"
   },
   {
    "tier": 6,
@@ -4517,7 +5757,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kuwinda-united-youth"
   },
   {
    "tier": 6,
@@ -4526,7 +5767,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-kws-kongoni"
   },
   {
    "tier": 6,
@@ -4535,7 +5777,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-lenana-young-stars"
   },
   {
    "tier": 6,
@@ -4544,7 +5787,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-lsa"
   },
   {
    "tier": 6,
@@ -4553,7 +5797,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-lseh-fc"
   },
   {
    "tier": 6,
@@ -4562,7 +5807,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-makombora-bulls-fc"
   },
   {
    "tier": 6,
@@ -4571,7 +5817,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-maranatha-fc"
   },
   {
    "tier": 6,
@@ -4580,7 +5827,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-maroon-young-stars-fc"
   },
   {
    "tier": 6,
@@ -4589,7 +5837,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-matata-fc"
   },
   {
    "tier": 6,
@@ -4598,7 +5847,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-mcc-fc"
   },
   {
    "tier": 6,
@@ -4607,7 +5857,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-meltah-kabiria"
   },
   {
    "tier": 6,
@@ -4616,7 +5867,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-midcity-fc"
   },
   {
    "tier": 6,
@@ -4625,7 +5877,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-mtaani-fc"
   },
   {
    "tier": 6,
@@ -4634,7 +5887,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-nairobi-chapel-fc"
   },
   {
    "tier": 6,
@@ -4643,7 +5897,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ngara-sportiff"
   },
   {
    "tier": 6,
@@ -4652,7 +5907,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ngong-111-fc"
   },
   {
    "tier": 6,
@@ -4661,7 +5917,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-ongata-academy-fc"
   },
   {
    "tier": 6,
@@ -4670,7 +5927,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-pelicojam"
   },
   {
    "tier": 6,
@@ -4679,7 +5937,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-potters-fc"
   },
   {
    "tier": 6,
@@ -4688,7 +5947,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-powergen-fc"
   },
   {
    "tier": 6,
@@ -4697,7 +5957,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-provost-fc"
   },
   {
    "tier": 6,
@@ -4706,7 +5967,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-real-stars-united"
   },
   {
    "tier": 6,
@@ -4715,7 +5977,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-red-stars-fc"
   },
   {
    "tier": 6,
@@ -4724,7 +5987,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-rerec-fc"
   },
   {
    "tier": 6,
@@ -4733,7 +5997,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-river-plate-fc"
   },
   {
    "tier": 6,
@@ -4742,7 +6007,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-roslyn-fc"
   },
   {
    "tier": 6,
@@ -4751,7 +6017,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-royal-united-fc"
   },
   {
    "tier": 6,
@@ -4760,7 +6027,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-runda-union-fc"
   },
   {
    "tier": 6,
@@ -4769,7 +6037,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-runda-view-fc"
   },
   {
    "tier": 6,
@@ -4778,7 +6047,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-samwest-youth-fc"
   },
   {
    "tier": 6,
@@ -4787,7 +6057,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-shalom-yassets"
   },
   {
    "tier": 6,
@@ -4796,7 +6067,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-shammah-splendid"
   },
   {
    "tier": 6,
@@ -4805,7 +6077,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-shincheoji"
   },
   {
    "tier": 6,
@@ -4814,7 +6087,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-simba-cranes"
   },
   {
    "tier": 6,
@@ -4823,7 +6097,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-slumscore-kings"
   },
   {
    "tier": 6,
@@ -4832,7 +6107,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-soka-talent-academy"
   },
   {
    "tier": 6,
@@ -4841,7 +6117,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-south-b-allstars"
   },
   {
    "tier": 6,
@@ -4850,7 +6127,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-super-eagles-fa"
   },
   {
    "tier": 6,
@@ -4859,7 +6137,8 @@
    "zone": "Nairobi West Zone B",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-b",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-talent-quest-sports"
   },
   {
    "tier": 6,
@@ -4868,7 +6147,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-team-machindye-sc"
   },
   {
    "tier": 6,
@@ -4877,7 +6157,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-team-umeme"
   },
   {
    "tier": 6,
@@ -4886,7 +6167,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-toronto-youth-fc"
   },
   {
    "tier": 6,
@@ -4895,7 +6177,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-uon-fc"
   },
   {
    "tier": 6,
@@ -4904,7 +6187,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-uthiru-vision-fc"
   },
   {
    "tier": 6,
@@ -4913,7 +6197,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-uweza-youth-fc"
   },
   {
    "tier": 6,
@@ -4922,7 +6207,8 @@
    "zone": "Nairobi West Zone A",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-a",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-vapor-ngong"
   },
   {
    "tier": 6,
@@ -4931,7 +6217,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-vision-sports-academy"
   },
   {
    "tier": 6,
@@ -4940,7 +6227,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-white-eagles-fc"
   },
   {
    "tier": 6,
@@ -4949,7 +6237,8 @@
    "zone": "Nairobi West Zone C",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-c",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-wolfspack"
   },
   {
    "tier": 6,
@@ -4958,7 +6247,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-wysa"
   },
   {
    "tier": 6,
@@ -4967,7 +6257,8 @@
    "zone": "Nairobi West Zone D",
    "source": "https://fkfnairobiwest.ke/leagues/county-men-zone-d",
    "status": "Branch standings",
-   "players": []
+   "players": [],
+   "id": "6-young-city"
   },
   {
    "tier": 7,
@@ -4976,7 +6267,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-autosprings-fc"
   },
   {
    "tier": 7,
@@ -4985,7 +6282,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-blue-stars"
   },
   {
    "tier": 7,
@@ -4994,7 +6297,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-dragon-fc"
   },
   {
    "tier": 7,
@@ -5003,7 +6312,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-farlyndum-fc"
   },
   {
    "tier": 7,
@@ -5012,7 +6327,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-gatimu-fc"
   },
   {
    "tier": 7,
@@ -5021,7 +6342,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-golden-gate"
   },
   {
    "tier": 7,
@@ -5030,7 +6357,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-kabuku-sportiff"
   },
   {
    "tier": 7,
@@ -5039,7 +6372,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-kamirithu-reformers"
   },
   {
    "tier": 7,
@@ -5048,7 +6387,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-limuru-fc"
   },
   {
    "tier": 7,
@@ -5057,7 +6402,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-maramba-superstars"
   },
   {
    "tier": 7,
@@ -5066,7 +6417,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-nasico-fc"
   },
   {
    "tier": 7,
@@ -5075,7 +6432,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-okoa-eagles"
   },
   {
    "tier": 7,
@@ -5084,7 +6447,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-panel-stars"
   },
   {
    "tier": 7,
@@ -5093,7 +6462,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-phone-place"
   },
   {
    "tier": 7,
@@ -5102,7 +6477,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-riara-united"
   },
   {
    "tier": 7,
@@ -5111,7 +6492,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-ridge-cabin"
   },
   {
    "tier": 7,
@@ -5120,7 +6507,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-shoppers-fc"
   },
   {
    "tier": 7,
@@ -5129,7 +6522,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-sundown-youth"
   },
   {
    "tier": 7,
@@ -5138,7 +6537,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-tesa-fc"
   },
   {
    "tier": 7,
@@ -5147,7 +6552,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-tropi-flora"
   },
   {
    "tier": 7,
@@ -5156,7 +6567,13 @@
    "zone": "Limuru",
    "source": "https://kenyafootballdata.com/tournament_statistics.php?t=uftn0102",
    "status": "Source-listed snapshot",
-   "players": []
+   "players": [],
+   "profile": {
+    "county": "Kiambu",
+    "countySource": "https://kenyafootballdata.com/directory.php?c=FKF&f=League",
+    "locationType": "Competition area only; individual club location not established"
+   },
+   "id": "7-unifilters-fc"
   }
  ]
 }
